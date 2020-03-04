@@ -1,4 +1,4 @@
-### Semantic model
+### Semantic model figure
 
 <p align="center"> 
     <a href="https://drive.google.com/open?id=1HXyAfde8vmhn6yPiwlm37FpysIt9YqOS" target="_blank">
