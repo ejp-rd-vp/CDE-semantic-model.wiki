@@ -15,25 +15,7 @@ The semantic data model is presented below in 11 modules describing the differen
 ## Feedback
 Your feedback is more than welcome it will help us improve our semantic data model. Please use [github issues](https://github.com/LUMC-BioSemantics/ERN-common-data-elements/issues) to provide your feedback. If you are new to github please see [this video](https://www.youtube.com/watch?v=TJlYiMp8FuY) to know more about github issues.   
 
-## Module: person
 
-<p align="center"> 
-    <a href="https://drive.google.com/open?id=1HXyAfde8vmhn6yPiwlm37FpysIt9YqOS" target="_blank">
-        <img src="https://github.com/LUMC-BioSemantics/ERN-common-data-elements/blob/master/images/0_Patient_role.png"> 
-    </a>
-</p>
-
-[Link to ShEx (shape expression)](https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/master/shex/person)
-
-## Module: Pseudonym
-
-Notes: Pseudonym is modelled as a string.
-
-<p align="center"> 
-    <a href="https://drive.google.com/open?id=1c_13PbOMnmM7gt-0JH10q0pcFHLDdiXE" target="_blank">
-        <img src="https://github.com/LUMC-BioSemantics/ERN-common-data-elements/blob/master/images/1_Pseudonym.png">
-    </a>
-</p>
 
 
 ## Module: Personal information
