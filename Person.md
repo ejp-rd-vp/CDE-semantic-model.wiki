@@ -9,8 +9,7 @@
 ***
 
 ### ShEx
-
-```
+``` ShEx
 PREFIX : <http://purl.org/biosemantics-lumc/shex/ern-common-data-elements/>
 PREFIX obo: <http://purl.obolibrary.org/obo/> 
 
@@ -28,7 +27,7 @@ PREFIX obo: <http://purl.obolibrary.org/obo/>
 
 ### Example turtle
 
-```
+```ttl
 @prefix : <http://purl.org/biosemantics-lumc/example-rdf/ern-common-data-elements/> .
 @prefix obo: <http://purl.obolibrary.org/obo/> . 
 
