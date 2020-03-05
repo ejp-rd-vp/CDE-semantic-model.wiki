@@ -11,6 +11,20 @@ _To make rare disease registry data Interoperable (the 'I' in FAIR). Version 0.1
 Here, we present a semantic data model of [the set of common data elements for rare diseases registration](http://www.erare.eu/sites/default/files/SetCommonData-EU%20RD%20Platform_CDS%20_final.pdf) recommended by the European commission joint research centre. There are 16 data elements: ‘Pseudonym’, ‘Date of Birth’, ‘Sex’, ‘Patient’s status’, ‘Date of death’, ‘First contact with specialised centre’, ‘Age at onset’, Age at diagnosis’, ‘Diagnosis of the rare disease’, ‘Genetic diagnosis’, ‘Undiagnosed case’, ‘Agreement to be contacted for research purposes’, ‘Consent to the reuse of data’, ’Biological sample’, ‘Link to a biobank’, ‘Classification of functioning/disability’.
 
 The semantic data model is presented below in 11 modules describing the different 16 data elements. Central to each module is the 'person'. Each module has in addition different characteristics assigned to the person.
+
+
+### Modules
+  * [Person](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Person)
+  * [Pseudonym](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Pseudonym)
+  * [Personal information](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Personal-information)
+  * [Patient status](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Patient-status)
+  * [Care pathway](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Care-pathway)
+  * [Disease history and diagnosis](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Disease-history-and-diagnosis)
+  * [Genetic diagnosis](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Genetic-diagnosis)
+  * [Undiagnosed](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Undiagnosed)
+  * [Consent](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Consent)
+  * [Biobanks](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Biobanks)
+  * [Disability](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Disability)
    
 
 ## General notes
