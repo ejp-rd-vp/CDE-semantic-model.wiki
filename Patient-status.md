@@ -1,3 +1,6 @@
+### Notes
+- 'Patient’s status' (Patient alive or dead). These can be 'Alive', 'Dead', 'Lost in follow-up', or 'Opted-out'. If patients opt-out, their data can no longer be collected. It is unclear whether the data already been collected (before patient opted-out) can be left in or needs to be removed. 'Opted-out' should also be somehow linked to 7.1. (Agreement to be contacted for research purposes) and 7.2. (Consent to the reuse of data) under 'Module: Consent', but it is unclear how this link should look like.
+
 ### Semantic model figure
 
 <p align="center">
