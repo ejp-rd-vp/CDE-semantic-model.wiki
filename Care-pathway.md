@@ -1,3 +1,6 @@
+### Notes
+- 'First contact with specialised centre' (Date of first contact with specialised centre): Date (dd/mm/yyyy). This refers to the specialised center in the ERN. Only specialized centers can fill in the database. Open questions: ehat if people move or go to different specialized centers?
+
 ### Semantic model figure
 
 <p align="center">
