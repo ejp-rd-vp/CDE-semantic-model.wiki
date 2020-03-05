@@ -3,3 +3,12 @@
 * Modules
   * [Person](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Person)
   * [Pseudonym](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Pseudonym)
+  * [Personal information](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Personal-information)
+  * [Patient status](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Patient-status)
+  * [Care pathway](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Care-pathway)
+  * [Disease history and diagnosis](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Disease-history-and-diagnosis)
+  * [Genetic diagnosis](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Genetic-diagnosis)
+  * [Undiagnosed](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Undiagnosed)
+  * [Consent](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Consent)
+  * [Biobanks](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Biobanks)
+  * [Disability](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Disability)
