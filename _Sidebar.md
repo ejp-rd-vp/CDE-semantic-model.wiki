@@ -1,5 +1,5 @@
 * [Home](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Home)
-* [Modeling Process](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Modelling-Process)
+* [Modeling Process](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Modeling-Process)
 * Modules
   * [Person](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Person)
   * [Pseudonym](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Pseudonym)
