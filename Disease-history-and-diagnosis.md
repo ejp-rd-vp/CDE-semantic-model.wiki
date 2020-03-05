@@ -1,3 +1,8 @@
+### Notes
+- 'Age at onset' (Age at which symptoms/signs first appeared). These can be 'Antenatal', 'At birth', 'Date (dd/mm/yyyy)', or 'Undetermined'.
+- 'Diagnosis of the rare disease' (Diagnosis retained by the specialised centre): Orpha code (strongly recommended - see link) / Alpha code / ICD-9 code / ICD-9 CM code / ICD-10 code. In case of non-rare disease where no Orpha code is available the Disease ontology should be used.
+
+
 ### Semantic model figure
 
 <p align="center">
