@@ -1,3 +1,7 @@
+### Notes
+- We have added ‘no diagnosis’ as an option to the model for cases where no diagnosis is available. In addition phenotype and genotype can be collected for these patients.
+
+
 ### Semantic model figure
 
 <p align="center">
