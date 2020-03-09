@@ -4,7 +4,7 @@
 ### Semantic model figure
 
 <p align="center">
-    <a href="https://drive.google.com/open?id=10kokKPHOK6v63yirSlccEnzBdHGjj8Pf" target="_blank">
+    <a href="https://github.com/LUMC-BioSemantics/ERN-common-data-elements/blob/master/images/4_Care_pathway.png" target="_blank">
         <img src="https://github.com/LUMC-BioSemantics/ERN-common-data-elements/blob/master/images/4_Care_pathway.png">
     </a>
 </p>
@@ -14,10 +14,9 @@
 ### ShEx
 
 ``` ShEx
-PREFIX : <http://purl.org/biosemantics-lumc/shex/ern-common-data-elements/>
+PREFIX : <http://purl.org/ejp-rd/cde/v010/shex/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX sio: <http://semanticscience.org/resource/>
-PREFIX ncit: <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX loinc: <http://purl.bioontology.org/ontology/LNC/>
 
@@ -28,7 +27,7 @@ PREFIX loinc: <http://purl.bioontology.org/ontology/LNC/>
 }
 
 :visitShape IRI {
-    a [ncit:C39564];
+    a [obo:NCIT_C39564];
     sio:SIO_000008 @:visitDateShape
 }
 
@@ -36,6 +35,7 @@ PREFIX loinc: <http://purl.bioontology.org/ontology/LNC/>
     a [loinc:MTHU048806];
     sio:SIO_000300 xsd:dateTime
 }
+
 ```
 
 ***
@@ -43,5 +43,22 @@ PREFIX loinc: <http://purl.bioontology.org/ontology/LNC/>
 ### Example turtle
 
 ```ttl
-TODO
+@prefix : <http://purl.org/ejp-rd/cde/v010/example-rdf/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix sio: <http://semanticscience.org/resource/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix loinc: <http://purl.bioontology.org/ontology/LNC/> .
+
+:person1
+  a obo:NCBITaxon_9606 ;
+  obo:RO_0000056 :visit1 .
+
+:visit1
+  a obo:NCIT_C39564 ;
+  sio:SIO_000008  :visitDate1 .
+
+:visitDate1
+  a loinc:MTHU048806 ;
+  sio:SIO_000300 "2020-01-01T10:10:10"^^xsd:dateTime .
+
 ```
