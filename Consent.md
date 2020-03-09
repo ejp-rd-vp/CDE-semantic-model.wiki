@@ -1,7 +1,7 @@
 ### Semantic model figure
 
 <p align="center">
-    <a href="https://drive.google.com/open?id=1KXsXcmG_M2v6iQOEHzbHym9yZJL6nLNO" target="_blank">
+    <a href="https://github.com/LUMC-BioSemantics/ERN-common-data-elements/blob/master/images/8_Consent.png" target="_blank">
         <img src="https://github.com/LUMC-BioSemantics/ERN-common-data-elements/blob/master/images/8_Consent.png">
     </a>
 </p>
