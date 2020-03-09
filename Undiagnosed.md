@@ -5,7 +5,7 @@
 ### Semantic model figure
 
 <p align="center">
-    <a href="https://drive.google.com/open?id=16S5cdmcYPiFzlzpicky6eNm_20HXaYfX" target="_blank">
+    <a href="https://github.com/LUMC-BioSemantics/ERN-common-data-elements/blob/master/images/7_Undiagnosed.png" target="_blank">
         <img src="https://github.com/LUMC-BioSemantics/ERN-common-data-elements/blob/master/images/7_Undiagnosed.png">
     </a>
 </p>
