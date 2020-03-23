@@ -1,5 +1,6 @@
 * [Home](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Home)
 * [Modelling Process](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Modelling-Process)
+  * [List of Ontologies used](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/List-of-Ontologies-in-the-model)
 * Modules
   * [Person](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Person)
   * [Pseudonym](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Pseudonym)
