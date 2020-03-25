@@ -31,7 +31,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>rdc-meta, rdc
    </td>
-   <td>In the images the prefix is <em>rdc-meta</em> but in the Shex and Turtle files the prefix is <em>rdc.</em>
+   <td>In the images the prefix is <em>rdc-meta</em> but in the ShEx and Turtle files the prefix is <em>rdc.</em>
    </td>
   </tr>
   <tr>
@@ -41,7 +41,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>ncbi, obo
    </td>
-   <td>In the images the prefix is <em>ncbi</em> but in the Shex and Turtle files the prefix is <em>obo.</em>
+   <td>In the images the prefix is <em>ncbi</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
    </td>
   </tr>
   <tr>
@@ -51,7 +51,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>ncit, obo
    </td>
-   <td>In the images the prefix is <em>ncit</em> but in the Shex and Turtle files the prefix is <em>obo.</em>
+   <td>In the images the prefix is <em>ncit</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
    </td>
   </tr>
   <tr>
@@ -81,7 +81,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>pato, obo
    </td>
-   <td>In the images the prefix is <em>pato</em> but in the Shex and Turtle files the prefix is <em>obo.</em>
+   <td>In the images the prefix is <em>pato</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
    </td>
   </tr>
   <tr>
@@ -91,7 +91,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>orpha
    </td>
-   <td>ORDO is only used in the image and not in the Shex and Turtle files.
+   <td>ORDO is only used in the image and not in the ShEx and Turtle files.
    </td>
   </tr>
   <tr>
@@ -131,7 +131,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>vario, obo
    </td>
-   <td>In the images the prefix is <em>vario</em> but in the Shex and Turtle files the prefix is <em>obo.</em>
+   <td>In the images the prefix is <em>vario</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
    </td>
   </tr>
   <tr>
@@ -141,7 +141,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>omit
    </td>
-   <td>OMIT is the ‘Disease history and diagnosis’ module image, but is not in Shex or Turtle files
+   <td>OMIT is the ‘Disease history and diagnosis’ module image, but is not in ShEx or Turtle files
    </td>
   </tr>
   <tr>
@@ -151,7 +151,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>hp, obo
    </td>
-   <td>In the images the prefix is <em>hp</em> but in the Shex and Turtle files the prefix is <em>obo.</em>
+   <td>In the images the prefix is <em>hp</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
    </td>
   </tr>
   <tr>
@@ -161,7 +161,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>ico, obo
    </td>
-   <td>In the images the prefix is <em>ico</em> but in the Shex and Turtle files the prefix is <em>obo.</em>
+   <td>In the images the prefix is <em>ico</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
    </td>
   </tr>
   <tr>
@@ -171,7 +171,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>omiabis
    </td>
-   <td>OMIABIS is not in the whole model figure, is part of the ‘Biobank’ module Shex file.
+   <td>OMIABIS is not in the whole model figure, is part of the ‘Biobank’ module ShEx file.
    </td>
   </tr>
   <tr>
@@ -181,7 +181,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>edam
    </td>
-   <td>EDAM is not in the whole model figure, is part of the module ‘Pseudonym’ Shex file.
+   <td>EDAM is not in the whole model figure, is part of the module ‘Pseudonym’ ShEx file.
    </td>
   </tr>
   <tr>
@@ -191,7 +191,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>obo
    </td>
-   <td>GENO is not in the whole model figure, is part of the module ‘Undiagnosis’ Shex file.
+   <td>GENO is not in the whole model figure, is part of the module ‘Undiagnosis’ ShEx file.
    </td>
   </tr>
   <tr>
@@ -211,7 +211,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>ro, obo
    </td>
-   <td>In the images the prefix is <em>ro</em> but in the Shex and Turtle files the prefix is <em>obo.</em>
+   <td>In the images the prefix is <em>ro</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
    </td>
   </tr>
   <tr>
@@ -221,7 +221,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>iao, obo
    </td>
-   <td>In the images the prefix is <em>iao</em> but in the Shex and Turtle files the prefix is <em>obo.</em>
+   <td>In the images the prefix is <em>iao</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
    </td>
   </tr>
   <tr>
@@ -241,7 +241,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>ero, obo
    </td>
-   <td>In the images the prefix is <em>ero</em> but in the Shex and Turtle files the prefix is <em>obo.</em>
+   <td>In the images the prefix is <em>ero</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
    </td>
   </tr>
   <tr>
@@ -251,7 +251,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>wiki, wdp
    </td>
-   <td>In the images the prefix is <em>wiki</em> but in the Shex and Turtle files the prefix is <em>wdp.</em> We also need to discuss if we need to use this since it is not an ontology
+   <td>In the images the prefix is <em>wiki</em> but in the ShEx and Turtle files the prefix is <em>wdp.</em> We also need to discuss if we need to use this since it is not an ontology
    </td>
   </tr>
   <tr>
@@ -285,4 +285,4 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
 
 In some cases the prefixes on ontologies are tied to the OBO foundry. In these cases we make a decision to use readable prefixes for the images and keep it _obo_ for the files.
 
-In cases where the term ids are numbers we could also use (human-readable) labels for the images and the identifiers for the Shex and Turtle files.
+In cases where the term ids are numbers we could also use (human-readable) labels for the images and the identifiers for the ShEx and Turtle files.
