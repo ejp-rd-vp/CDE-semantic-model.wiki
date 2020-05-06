@@ -14,8 +14,9 @@
   * [Biobanks](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Biobanks)
   * [Disability](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Disability)
 * Modules following SIO Core "Strawman" Model
-  * Person
+  * [Core Model] (https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Core-model-SIO)
   * [Pseudonym](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Pseudonym-SIO)
   * [Personal information](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Personal-information-SIO)
   * [Patient status](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Patient-status-SIO)
+  * [Care pathway](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Care-pathway-SIO)
   
