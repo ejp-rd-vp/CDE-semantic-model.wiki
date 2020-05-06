@@ -1,8 +1,8 @@
 ### Semantic model figure
 
 <p align="center">
-    <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/Care_pathway_SIO.png" target="_blank">
-        <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/Care_pathway_SIO.png">
+    <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/4_Care_pathway_SIO.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/4_Care_pathway_SIO.png">
     </a>
 </p>
 
