@@ -22,6 +22,7 @@
   * [Disease history and diagnosis](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Disease-history-and-diagnosis-SIO)
   * [Genetic diagnosis](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Genetic-diagnosis-SIO)
   * [Undiagnosed](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Undiagnosed-SIO)
+  * [Consent](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Consent-SIO)
 
 
 
