@@ -21,5 +21,7 @@
   * [Care pathway](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Care-pathway-SIO)
   * [Disease history and diagnosis](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Disease-history-and-diagnosis-SIO)
   * [Genetic diagnosis](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Genetic-diagnosis-SIO)
+  * [Undiagnosed](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Undiagnosed-SIO)
+
 
 
