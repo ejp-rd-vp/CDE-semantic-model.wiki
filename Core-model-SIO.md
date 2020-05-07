@@ -19,3 +19,22 @@
       * specific type for quantitative rdf:type [sio:measurement-value](https://semanticscience.org/resource/measurement-value): a quantitative description that reflects the magnitude of some attribute.
       * specific base type for qualitative rdf:type [sio:object-quality](https://semanticscience.org/resource/object-quality)
          * e.g. [sio:phenotype](https://semanticscience.org/resource/phenotype):  an observable characteristic of an individual.
+
+
+### Use of Nodes
+
+   * Every beige node must have a unique identifier
+      * We recommend using the base URI of the overall document, followed by a document-fragment, followed by some unique id
+         * e.g. http://ejp.org/thispatient123#role_AB443492
+   * Regarding the re-use of nodes, we have the following advice:
+      * Every measurement value or phenotype MUST have a novel unique identifier
+      * Quality node URIs MAY be re-used to refer to the same quality of the same individual over multiple observations; however, distinct URIs MUST be anticipated by agents
+         * (this recognizes that it will not always be possible for a data entry process to look-up the URI of the Quality node from a previous observation, or from another location where this Quality was observed)
+      * Role node URIs MAY be re-used to refer to the same role of the same individual over multiple processes; however, distinct URIs MUST be anticipated by agents
+         * (this recognizes that it will not always be possible for a data entry process to look-up the URI of the Role node from a previous observation, or from another location where this Role was manifest)
+      * Process node URIs MUST NOT be re-used
+      * Entity node URIs MAY be distinct; the identification of the same entity occurs via the Identifier node
+      * Identifier node URIs MAY be distinct; the identification of the same identifier is the combination of identifier type and value (i.e. the id within a specific identifier namespace)
+
+
+   
