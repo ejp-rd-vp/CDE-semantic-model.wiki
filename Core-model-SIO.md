@@ -10,9 +10,9 @@
 
 ### Core Concepts:
 
-   * Identifier
-   * Role
-   * Entity
-   * Process
-   * Quality
-   * Measurement value
+   * Identifier:  Base rdf:type [sio:identifier](https://semanticscience.org/resource/identifier)
+   * Role: Base rdf:type [sio:role](https://semanticscience.org/resource/role)
+   * Entity:  Base rdf:type [sio:object](https://semanticscience.org/resource/object)
+   * Process:  Base rdf:type [sio:process](https://semanticscience.org/resource/process)
+   * Quality:  Base rdf:type [sio:quality](https://semanticscience.org/resource/quality)
+   * Measurement value:  Base rdf:type [sio:attribute](https://semanticscience.org/resource/attribute); specific types for quantitative (rdf:type [sio:measurement-value](https://semanticscience.org/resource/attribute) and quantitative (rdf:type [sio:phenotype](https://semanticscience.org/resource/phenotype)
