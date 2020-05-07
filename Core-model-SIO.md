@@ -15,6 +15,6 @@
    * Entity:  Base rdf:type [sio:object](https://semanticscience.org/resource/object)
    * Process:  Base rdf:type [sio:process](https://semanticscience.org/resource/process)
    * Quality:  Base rdf:type [sio:quality](https://semanticscience.org/resource/quality)
-   * Measurement value:  Base rdf:type [sio:attribute](https://semanticscience.org/resource/attribute)
-      * specific type for quantitative rdf:type [sio:measurement-value](https://semanticscience.org/resource/attribute) 
-      * specific type for qualitative rdf:type [sio:phenotype](https://semanticscience.org/resource/phenotype)
+   * Measurement value OR quality OR phenotype:
+      * specific type for quantitative rdf:type [sio:measurement-value](https://semanticscience.org/resource/measurement-value) 
+      * specific type for qualitative rdf:type [sio:object-quality](https://semanticscience.org/resource/object-quality)
