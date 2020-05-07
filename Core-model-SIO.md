@@ -7,3 +7,12 @@
 </p>
 
 ***
+
+### Core Concepts:
+
+   * Identifier
+   * Role
+   * Entity
+   * Process
+   * Quality
+   * Measurement value
