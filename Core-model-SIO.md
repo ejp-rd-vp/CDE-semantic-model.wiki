@@ -36,5 +36,7 @@
       * Entity node URIs MAY be distinct; the identification of the same entity occurs via the Identifier node
       * Identifier node URIs MAY be distinct; the identification of the same identifier is the combination of identifier type and value (i.e. the id within a specific identifier namespace)
 
+###Caveats
 
+   * The SIO Ontology currently cannot adequately represent qualitative observations/measurements.  As such, we are modelling this using "has phenotype --> some phenotype/object-quality".  As such, this aspect of the model will likely change over the next few months.
    
