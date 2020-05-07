@@ -21,7 +21,7 @@
          * e.g. [sio:phenotype](https://semanticscience.org/resource/phenotype):  an observable characteristic of an individual.
 
 
-### Use of Nodes
+### Identification of Nodes
 
    * Every beige node must have a unique identifier
       * We recommend using the base URI of the overall document, followed by a document-fragment, followed by some unique id
