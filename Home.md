@@ -3,6 +3,8 @@
 ***
 > ###  Status: The rdf model is still in an early development stage. The current version of the model is intended for internal use and testing purpose only.  
 
+There are two versions of the model(s).  One captures the features/facets of the JRC as free-form entity-relationship diagrams (see the top set of models in the navigation box to the right of the screen).  The second version of the model(s) uses the [SemanticScience Integrated Ontology](https://github.com/MaastrichtU-IDS/semanticscience) as an overarching framework for scholarly knowledge representation, into which these facets are mapped and organized.
+
 ***
 
 
@@ -13,7 +15,7 @@ Here, we present a semantic data model of [the set of common data elements for r
 The semantic data model is presented below in 11 modules describing the different 16 data elements. Central to each module is the 'person'. Each module has in addition different characteristics assigned to the person.
 
 
-### Modules
+### Modules (free-form)
   * [Person](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Person)
   * [Pseudonym](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Pseudonym)
   * [Personal information](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Personal-information)
@@ -25,6 +27,7 @@ The semantic data model is presented below in 11 modules describing the differen
   * [Consent](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Consent)
   * [Biobanks](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Biobanks)
   * [Disability](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Disability)
+
    
 
 ## General notes
