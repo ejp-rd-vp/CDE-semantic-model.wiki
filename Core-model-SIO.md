@@ -11,8 +11,8 @@
 ### Core Concepts:
 
    * Identifier:  Base rdf:type [sio:identifier](https://semanticscience.org/resource/identifier): a label that specifically refers to (identifies) an entity (instance/type).
+   * Entity:  Base rdf:type [sio:object](https://semanticscience.org/resource/object): An object is an entity that is wholly identifiable at any instant of time during which it exists.  The entity may be a Person or a Machine.  The entity MUST be involved in a Process via it's Role node.
    * Role: Base rdf:type [sio:role](https://semanticscience.org/resource/role): describes behaviours, rights and obligations of an entity in some particular circumstance.
-   * Entity:  Base rdf:type [sio:object](https://semanticscience.org/resource/object): An object is an entity that is wholly identifiable at any instant of time during which it exists.
    * Process:  Base rdf:type [sio:process](https://semanticscience.org/resource/process): identifiable only through the unfolding of time, has temporal parts, and unless otherwise specified/predicted, cannot be identified from any instant of time in which it exists.
    * Quality:  Base rdf:type [sio:quality](https://semanticscience.org/resource/quality): an attribute that is intrinsically associated with its bearer (or its parts), but whose presence/absence and observed/measured value may vary.
    * Measurement value OR quality OR phenotype:
@@ -36,7 +36,11 @@
       * Entity node URIs MAY be distinct; the identification of the same entity occurs via the Identifier node
       * Identifier node URIs MAY be distinct; the identification of the same identifier is the combination of identifier type and value (i.e. the id within a specific identifier namespace)
 
-###Caveats
+### Optional Nodes
+
+   * Quality is an optional node, for a specific role/process
+      * for example, the process of consent-taking is not measuring an "intrinsic attribute" of a Person
+### Caveats
 
    * The SIO Ontology currently cannot adequately represent qualitative observations/measurements.  As such, we are modelling this using "has phenotype --> some phenotype/object-quality".  As such, this aspect of the model will likely change over the next few months.
    
