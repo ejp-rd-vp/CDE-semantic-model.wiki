@@ -7,3 +7,52 @@
 </p>
 
 ***
+
+### ShEx
+
+``` ShEx
+PREFIX : <http://purl.org/ejp-rd/cde/v020/shex/>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX sio: <http://semanticscience.org/resource/>
+PREFIX edam: <http://edamontology.org/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+
+:personShape IRI {
+  a [obo:NCBITaxon_9606];
+  sio:SIO_000228 @:personRoleShape
+}
+
+:personRoleShape IRI {
+  a [obo:OBI_0000093]
+}
+
+:identifierShape IRI {
+  a [edam:data_0842];
+  sio:SIO_000020 @:personRoleShape;
+  sio:SIO_000300 xsd:string
+}
+```
+
+***
+
+### Example turtle
+
+```ttl
+@prefix : <http://purl.org/ejp-rd/cde/v020/example-rdf/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix sio: <http://semanticscience.org/resource/> .
+@prefix edam: <http://edamontology.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+
+:person1 a obo:NCBITaxon_9606;
+  sio:SIO_000228 :role1 .
+
+:role1 a obo:OBI_0000093 .
+
+:identifier1 a edam:data_0842;
+  sio:SIO_000020 :role1;
+  sio:SIO_000300 "1234567890"^^xsd:string .
+```
+
