@@ -1,5 +1,13 @@
 ### Semantic model figure
 
+## Overall View (Color-coded for orientation in other model diagrams)
+<p align="center">
+    <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/Annotated+General+model+SIO.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/Annotated+General+model+SIO.png">
+    </a>
+</p>
+## More detail, showing two types of observations (still under consideration pending discussion with Michel)
+
 <p align="center">
     <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/complete_data_model_SIO.png" target="_blank">
         <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/complete_data_model_SIO.png">
