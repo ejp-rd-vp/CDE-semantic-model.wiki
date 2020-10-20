@@ -8,9 +8,11 @@
 
 ***
 
-### Example Turtle
 
-<code><pre>
+### Example turtle
+
+```ttl
+
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix sio: <http://semanticscience.org/resource/> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
@@ -29,4 +31,5 @@ obo:NCITC159705
 sio:process
     rdfs:label "process"@en .
 
-</pre></code>
+
+```
