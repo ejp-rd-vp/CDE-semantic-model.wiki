@@ -21,13 +21,13 @@
 @prefix rdcmeta: <http://rdf.biosemantics.org/ontologies/rd-connect/> .
 @prefix ex: <http://example.org/> .
 
-ex:geneticdiagnosticprocess
-    sio:has-output <http://example.org/geneticdiagnosticprocess#output1> ;
+ex:medicaldiagnosticprocess
+    sio:has-output <http://example.org/medicaldiagnosticprocess#output1> ;
     sio:start-date "2020-10-18T13:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     a sio:medical-diagnosis ;
-    rdfs:label "genetic diagnostic process" .
+    rdfs:label "medical diagnostic process" .
 
-<http://example.org/geneticdiagnosticprocess#output1>
+<http://example.org/medicaldiagnosticprocess#output1>
     a <https://snomedbrowser.com/Codes/Details/282292002> ;
     rdfs:label "Uncertain Diagnosis" .
 
@@ -43,7 +43,7 @@ ex:patientX
     a sio:patient .
 
 ex:patientrole
-    sio:is-realized-in ex:geneticdiagnosticprocess ;
+    sio:is-realized-in ex:medicaldiagnosticprocess ;
     a sio:patient-role, sio:role ;
     rdfs:label "Patient role" .
 
