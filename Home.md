@@ -37,6 +37,8 @@ The semantic data model is presented below in 11 modules describing the differen
   * [Genetic diagnosis](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Genetic-diagnosis-SIO)
   * [Undiagnosed](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Undiagnosed-SIO)
   * [Consent](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Consent-SIO)
+  * [Biobanks](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Biobanks-SIO)
+  * [Disability](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Disability-SIO)
 
    
 
