@@ -62,6 +62,28 @@ An example rdf of person's gender
 
 ***
 
+### ShEx figure
+
+Date of birth
+
+<p align="center">
+    <a href="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/2_Personal_information_birthdate.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/2_Personal_information_birthdate.png">
+    </a>
+</p>
+
+***
+Gender
+
+<p align="center">
+    <a href="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/2_Personal_information_gender.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/2_Personal_information_gender.png">
+    </a>
+</p>
+
+
+***
+
 ### ShEx
 Date of birth
 ```
