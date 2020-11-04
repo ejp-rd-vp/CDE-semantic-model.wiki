@@ -89,22 +89,21 @@ An example rdf of person's birthdate
 @prefix sio: <http://semanticscience.org/resource/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+:person_ a sio:SIO_000498 ;
+  sio:SIO_000228 :role_ ;
+  sio:SIO_000217 :quality_ .
 
-:person1 a obo:NCBITaxon_9606;
-  sio:SIO_000228 :role1;
-  sio:SIO_000217 :birthDateQuality .
+:quality_ a obo:NCIT_C68615 ;
+  sio:SIO_000642  :output_ .
 
-:birthDateQuality a obo:NCIT_C68615;
-  sio:SIO_000642  :birthDateOutput .
+:role_ a obo:OBI_0000093 ;
+  sio:SIO_000356 :process_ .
 
-:role1 a obo:OBI_0000093;
-  sio:SIO_000356 :birthDateProcess .
+:process_ a sio:SIO_000006 ;
+  sio:SIO_000229 :output_ .
 
-:birthDateProcess sio:SIO_000229 :birthDateOutput .
-
-:birthDateOutput a sio:SIO_000340;
+:output_ a sio:SIO_000340 ;
   sio:SIO_000300 "2020-02-31T12:00:00"^^xsd:dateTime .
-
 ```
 
 An example rdf of person's gender
@@ -115,18 +114,18 @@ An example rdf of person's gender
 @prefix sio: <http://semanticscience.org/resource/> .
 @prefix snomedct: <http://purl.bioontology.org/ontology/SNOMEDCT/> .
 
+:person_ a sio:SIO_000498 ;
+  sio:SIO_000228 :role_ ;
+  sio:SIO_000217 :quality_ .
 
-:person1 a obo:NCBITaxon_9606;
-  sio:SIO_000228 :role2;
-  sio:SIO_000217 :genderQuality .
+:role_ a obo:OBI_0000093 ;
+  sio:SIO_000356 :process_ .
 
-:role2 a obo:OBI_0000093;
-  sio:SIO_000356 :genderProcess .
+:quality_ a obo:NCIT_C17357 ;
+  sio:SIO_000642 :output_ .
 
-:genderQuality a obo:NCIT_C17357;
-  sio:SIO_000642 :genderOutput .
+:process_ a sio:SIO_000006 ;
+  sio:SIO_000229 :output_ .
 
-:genderProcess sio:SIO_000229 :genderOutput .
-
-:genderOutput a sio:SIO_000340, snomedct:703118005 .
+:output_ a sio:SIO_000340, snomedct:703118005 .
 ```
