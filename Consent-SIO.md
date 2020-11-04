@@ -40,7 +40,29 @@ PREFIX prov: <http://www.w3.org/ns/prov#>
 
 ### Example Turtle
 
-```rdf
+```ttl
+@prefix : <http://purl.org/ejp-rd/cde/v020/example-rdf/> .
+@prefix sio: <http://semanticscience.org/resource/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+:person_ a sio:SIO_000498 ;
+    sio:has-role :role_ .
+
+:role_ a obo:OBI_0000093 ;
+    sio:SIO_000356 :process_ .
+
+:process_ a obo:ICO_0000196 ;
+    sio:SIO_000229 <http://example.org/my_consent_document.pdf> ;
+    prov:startedAtTime "2020-10-18T13:00:00"^^xsd:dateTime .
+
+<http://example.org/my_consent_document.pdf> a sio:SIO_000340, obo:OBIB_0000488 .
+```
+
+Mark's example
+
+```ttl
 
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix sio: <http://semanticscience.org/resource/> .
