@@ -61,6 +61,17 @@
 ```
 
 ***
+
+### ShEx figure
+
+<p align="center">
+    <a href="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/10_Disability.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/10_Disability.png">
+    </a>
+</p>
+
+
+***
 ### ShEx
 
 ``` ShEx
