@@ -99,6 +99,17 @@ sio:role
     rdfs:label "Role" .
 ```
 
+### ShEx figure
+
+<p align="center">
+    <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/shex/sio-model/8_Consent.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/shex/sio-model/8_Consent.png">
+    </a>
+</p>
+
+
+***
+
 ***
 ### ShEx
 ``` ShEx
