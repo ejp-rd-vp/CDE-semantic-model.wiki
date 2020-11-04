@@ -45,14 +45,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 @prefix edam: <http://edamontology.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+:person_ a sio:SIO_000498 ;
+  sio:SIO_000228 :role_ .
 
-:person1 a obo:NCBITaxon_9606;
-  sio:SIO_000228 :role1 .
+:role_ a obo:OBI_0000093 .
 
-:role1 a obo:OBI_0000093 .
-
-:identifier1 a edam:data_0842;
-  sio:SIO_000020 :role1;
+:identifier_ a edam:data_0842 ;
+  sio:SIO_000020 :role_ ;
   sio:SIO_000300 "1234567890"^^xsd:string .
 ```
 
