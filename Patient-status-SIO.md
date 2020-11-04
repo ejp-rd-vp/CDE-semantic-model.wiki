@@ -62,6 +62,28 @@ An example rdf of person's dead date
 
 ***
 
+### ShEx figure
+
+Person's status
+
+<p align="center">
+    <a href="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/3_Patient_status.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/3_Patient_status.png">
+    </a>
+</p>
+
+***
+Person's dead date
+
+<p align="center">
+    <a href="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/3_Patient_status_dead_date.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/3_Patient_status_dead_date.png">
+    </a>
+</p>
+
+
+***
+
 ### ShEx
 
 Person's status
