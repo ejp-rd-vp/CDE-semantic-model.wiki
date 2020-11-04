@@ -11,26 +11,21 @@
 ### ShEx
 
 ``` ShEx
-PREFIX : <http://purl.org/ejp-rd/cde/v020/shex/>
+PREFIX : <http://purl.org/ejp-rd/cde/v010/shex/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX sio: <http://semanticscience.org/resource/>
+PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX edam: <http://edamontology.org/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 
 :personShape IRI {
-  a [obo:NCBITaxon_9606];
-  sio:SIO_000228 @:personRoleShape
-}
-
-:personRoleShape IRI {
-  a [obo:OBI_0000093]
+  a [obo:NCBITaxon_9606]
 }
 
 :identifierShape IRI {
   a [edam:data_0842];
-  sio:SIO_000020 @:personRoleShape;
-  sio:SIO_000300 xsd:string
+  dct:identifier xsd:string;
+  obo:IAO_0000219 @:personShape
 }
 ```
 
