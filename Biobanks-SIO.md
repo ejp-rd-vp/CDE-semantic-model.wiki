@@ -42,6 +42,20 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 ### Example turtle
 
 ```ttl
---TODO
+@prefix : <http://purl.org/biosemantics-lumc/example-rdf/ern-common-data-elements/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> . 
+@prefix sio: <http://semanticscience.org/resource/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+:specimen_ a sio:SIO_010412 ;
+  sio:SIO_000228 :role_ .
+
+:role_ a obo:OBI_0000740 ;
+  sio:SIO_000356 :storing_process_ .
+
+:storing_process_ a obo:ICO_0000060 ;
+  sio:SIO_000229 :biobank_ .
+
+:biobank_ a obo:OMIABIS_0001078 ;
+  sio:SIO_000300 "UK BioBank"^^xsd:string .
 ```
