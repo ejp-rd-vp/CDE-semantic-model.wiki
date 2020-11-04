@@ -93,23 +93,21 @@ An example rdf of person's status
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix sio: <http://semanticscience.org/resource/> .
 
-:person1
-  a obo:NCBITaxon_9606;
-  sio:SIO_000228 :role1;
-  sio:SIO_000217 :quality1 . 
 
+:person_ a sio:SIO_000498 ;
+  sio:SIO_000228 :role_ ;
+  sio:SIO_000217 :quality_ . 
 
-:role1 a obo:OBI_0000093;
-  sio:SIO_000356 :statusProcess1 .
+:role_ a obo:OBI_0000093 ;
+  sio:SIO_000356 :process_ .
 
+:process_ a sio:SIO_000006 ;
+  sio:SIO_000229 :output_ .
 
-:statusProcess1 sio:SIO_000229 :statusOutput1 .
+:output_ a obo:PATO_0001421 .
 
-:statusOutput1 a obo:PATO_0001421 .
-
-
-:quality1 a obo:NCIT_C25688;
-  sio:SIO_000642 :statusOutput1 .
+:quality_ a obo:NCIT_C25688 ;
+  sio:SIO_000642 :output_ .
 ```
 
 An example rdf of person's dead date
@@ -120,19 +118,19 @@ An example rdf of person's dead date
 @prefix sio: <http://semanticscience.org/resource/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-:person1
-  a obo:NCBITaxon_9606;
-  sio:SIO_000228 :role1;
-  sio:SIO_000217 :quality2 . 
+:person_ a sio:SIO_000498 ;
+  sio:SIO_000228 :role_ ;
+  sio:SIO_000217 :quality_ . 
 
-:role1 a obo:OBI_0000093;
-  sio:SIO_000356 :statusProcess2 .
+:role_ a obo:OBI_0000093;
+  sio:SIO_000356 :process_ .
 
-:statusProcess2 sio:SIO_000229 :statusOutput2 .
+:process_ a sio:SIO_000006 ;
+  sio:SIO_000229 :output_ .
 
-:statusOutput2 a sio:SIO_000340;
+:output_ a sio:SIO_000340 ;
   sio:SIO_000300  "1990-01-01T01:12:50"^^xsd:dateTime .
 
-:quality2 a obo:NCIT_C70810;
-  sio:SIO_000642 :statusOutput2 .
+:quality_ a obo:NCIT_C70810 ;
+  sio:SIO_000642 :output_ .
 ```
