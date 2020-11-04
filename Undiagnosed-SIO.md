@@ -109,6 +109,17 @@ sio:role
 
 ***
 
+### ShExfigure
+
+<p align="center">
+    <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/shex/sio-model/7_Undiagnosed.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/shex/sio-model/7_Undiagnosed.png">
+    </a>
+</p>
+
+
+***
+
 ### ShEx
 ``` ShEx
 PREFIX : <http://purl.org/ejp-rd/cde/v020/shex/>
