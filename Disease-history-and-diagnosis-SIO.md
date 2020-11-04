@@ -135,6 +135,16 @@ sio:role
 
 ***
 
+### ShEx figure
+
+<p align="center">
+    <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/shex/sio-model/5_Disease_history_and_diagnosis.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/shex/sio-model/5_Disease_history_and_diagnosis.png">
+    </a>
+</p>
+
+***
+
 ### ShEx
 
 Person's diagnosis
