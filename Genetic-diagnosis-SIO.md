@@ -125,6 +125,16 @@ bioass:BAO_0003064
     rdfs:label "HGNC:2928" .
 ```
 
+### ShEx figure
+
+<p align="center">
+    <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/shex/sio-model/6_Genetic_diagnosis.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/shex/sio-model/6_Genetic_diagnosis.png">
+    </a>
+</p>
+
+
+***
 
 ***
 ### ShEx
