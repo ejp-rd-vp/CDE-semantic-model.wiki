@@ -6,6 +6,60 @@
     </a>
 </p>
 
+
+***
+
+### Example turtle
+
+An example rdf of person's status
+
+```ttl
+@prefix : <http://purl.org/ejp-rd/cde/v020/example-rdf/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix sio: <http://semanticscience.org/resource/> .
+
+
+:person_ a sio:SIO_000498 ;
+  sio:SIO_000228 :role_ ;
+  sio:SIO_000217 :quality_ . 
+
+:role_ a obo:OBI_0000093 ;
+  sio:SIO_000356 :process_ .
+
+:process_ a sio:SIO_000006 ;
+  sio:SIO_000229 :output_ .
+
+:output_ a obo:PATO_0001421 .
+
+:quality_ a obo:NCIT_C25688 ;
+  sio:SIO_000642 :output_ .
+```
+
+An example rdf of person's dead date
+
+```ttl
+@prefix : <http://purl.org/ejp-rd/cde/v020/example-rdf/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix sio: <http://semanticscience.org/resource/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:person_ a sio:SIO_000498 ;
+  sio:SIO_000228 :role_ ;
+  sio:SIO_000217 :quality_ . 
+
+:role_ a obo:OBI_0000093;
+  sio:SIO_000356 :process_ .
+
+:process_ a sio:SIO_000006 ;
+  sio:SIO_000229 :output_ .
+
+:output_ a sio:SIO_000340 ;
+  sio:SIO_000300  "1990-01-01T01:12:50"^^xsd:dateTime .
+
+:quality_ a obo:NCIT_C70810 ;
+  sio:SIO_000642 :output_ .
+```
+
 ***
 
 ### ShEx
@@ -80,57 +134,4 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
   a [obo:NCIT_C70810];
   sio:SIO_000642 @:deadDateOutputShape
 }
-```
-
-***
-
-### Example turtle
-
-An example rdf of person's status
-
-```ttl
-@prefix : <http://purl.org/ejp-rd/cde/v020/example-rdf/> .
-@prefix obo: <http://purl.obolibrary.org/obo/> .
-@prefix sio: <http://semanticscience.org/resource/> .
-
-
-:person_ a sio:SIO_000498 ;
-  sio:SIO_000228 :role_ ;
-  sio:SIO_000217 :quality_ . 
-
-:role_ a obo:OBI_0000093 ;
-  sio:SIO_000356 :process_ .
-
-:process_ a sio:SIO_000006 ;
-  sio:SIO_000229 :output_ .
-
-:output_ a obo:PATO_0001421 .
-
-:quality_ a obo:NCIT_C25688 ;
-  sio:SIO_000642 :output_ .
-```
-
-An example rdf of person's dead date
-
-```ttl
-@prefix : <http://purl.org/ejp-rd/cde/v020/example-rdf/> .
-@prefix obo: <http://purl.obolibrary.org/obo/> .
-@prefix sio: <http://semanticscience.org/resource/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-
-:person_ a sio:SIO_000498 ;
-  sio:SIO_000228 :role_ ;
-  sio:SIO_000217 :quality_ . 
-
-:role_ a obo:OBI_0000093;
-  sio:SIO_000356 :process_ .
-
-:process_ a sio:SIO_000006 ;
-  sio:SIO_000229 :output_ .
-
-:output_ a sio:SIO_000340 ;
-  sio:SIO_000300  "1990-01-01T01:12:50"^^xsd:dateTime .
-
-:quality_ a obo:NCIT_C70810 ;
-  sio:SIO_000642 :output_ .
 ```
