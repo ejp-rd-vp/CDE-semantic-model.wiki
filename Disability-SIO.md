@@ -9,7 +9,7 @@
 
 ***
 
-### Example turtle
+### Example rdf (turtle)
 
 ```ttl
 @prefix : <http://purl.org/ejp-rd/cde/v020/example-rdf/> .
@@ -62,7 +62,8 @@
 
 ***
 
-### ShEx figure
+### Validation artifacts 
+##### ShEx figure
 
 <p align="center">
     <a href="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/10_Disability.png" target="_blank">
@@ -72,7 +73,7 @@
 
 
 ***
-### ShEx
+##### ShEx
 
 ``` ShEx
 PREFIX : <http://purl.org/ejp-rd/cde/v020/shex/>
