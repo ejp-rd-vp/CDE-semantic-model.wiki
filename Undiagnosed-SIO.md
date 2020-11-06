@@ -8,7 +8,7 @@
 
 
 ***
-### Example Turtle
+### Example rdf (turtle)
 
 ```ttl
 @prefix : <http://purl.org/ejp-rd/cde/v020/example-rdf/> .
@@ -109,7 +109,8 @@ sio:role
 
 ***
 
-### ShExfigure
+### Validation artifacts 
+##### ShEx figure
 
 <p align="center">
     <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/shex/sio-model/7_Undiagnosed.png" target="_blank">
@@ -120,7 +121,7 @@ sio:role
 
 ***
 
-### ShEx
+##### ShEx
 ``` ShEx
 PREFIX : <http://purl.org/ejp-rd/cde/v020/shex/>
 PREFIX obo: <http://purl.obolibrary.org/obo/> 
