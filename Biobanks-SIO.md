@@ -31,7 +31,8 @@
 
 ***
 
-### ShEx figure
+### Validation artifacts 
+##### ShEx figure
 
 <p align="center">
     <a href="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/9_Biobanks.png" target="_blank">
@@ -40,7 +41,7 @@
 </p>
 
 ***
-### ShEx
+##### ShEx
 
 ``` ShEx
 PREFIX : <http://purl.org/ejp-rd/cde/v020/shex/>
