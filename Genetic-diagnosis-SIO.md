@@ -125,7 +125,8 @@ bioass:BAO_0003064
     rdfs:label "HGNC:2928" .
 ```
 
-### ShEx figure
+### Validation artifacts 
+##### ShEx figure
 
 <p align="center">
     <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/shex/sio-model/6_Genetic_diagnosis.png" target="_blank">
@@ -136,9 +137,7 @@ bioass:BAO_0003064
 
 ***
 
-***
-### Validation artifacts 
-##### ShEx figure
+##### ShEx
 
 ``` ShEx
 PREFIX : <http://purl.org/ejp-rd/cde/v020/shex/>
