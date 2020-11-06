@@ -8,7 +8,7 @@
 
 ***
 
-### Example turtle
+### Example rdf (turtle)
 
 ```ttl
 @prefix : <http://purl.org/biosemantics-lumc/example-rdf/ern-common-data-elements/> .
