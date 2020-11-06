@@ -110,8 +110,6 @@ sio:role
 
 
 ***
-
-***
 ##### ShEx
 ``` ShEx
 PREFIX : <http://purl.org/ejp-rd/cde/v020/shex/>
