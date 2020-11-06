@@ -9,7 +9,7 @@
 
 ***
 
-### Example turtle
+### Example rdf (turtle)
 
 An example rdf of person's birthdate
 
@@ -62,7 +62,8 @@ An example rdf of person's gender
 
 ***
 
-### ShEx figure
+### Validation artifacts 
+##### ShEx figure
 
 Date of birth
 
@@ -84,7 +85,7 @@ Gender
 
 ***
 
-### ShEx
+##### ShEx
 Date of birth
 ```
 PREFIX : <http://purl.org/ejp-rd/cde/v020/shex/>
