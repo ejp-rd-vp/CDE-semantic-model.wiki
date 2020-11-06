@@ -8,7 +8,7 @@
 
 
 ***
-### Example Turtle
+### Example rdf (turtle)
 
 ```ttl
 @prefix : <http://purl.org/ejp-rd/cde/v020/example-rdf/> .
@@ -137,7 +137,9 @@ bioass:BAO_0003064
 ***
 
 ***
-### ShEx
+### Validation artifacts 
+##### ShEx figure
+
 ``` ShEx
 PREFIX : <http://purl.org/ejp-rd/cde/v020/shex/>
 PREFIX obo: <http://purl.obolibrary.org/obo/> 
