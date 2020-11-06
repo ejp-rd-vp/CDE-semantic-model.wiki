@@ -9,7 +9,7 @@
 
 ***
 
-### Example turtle
+### Example rdf (turtle)
 
 An example rdf of person's status
 
@@ -62,7 +62,8 @@ An example rdf of person's dead date
 
 ***
 
-### ShEx figure
+### Validation artifacts 
+##### ShEx figure
 
 Person's status
 
@@ -84,7 +85,7 @@ Person's dead date
 
 ***
 
-### ShEx
+##### ShEx
 
 Person's status
 
