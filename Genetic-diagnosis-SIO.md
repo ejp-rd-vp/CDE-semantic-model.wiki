@@ -126,6 +126,7 @@ bioass:BAO_0003064
 ```
 
 ### Validation artifacts 
+
 ##### ShEx figure
 
 <p align="center">
