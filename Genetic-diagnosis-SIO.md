@@ -58,7 +58,7 @@ ex:geneticdiagnosticprocess
     a obo:NCIT_C15709 ;
     rdfs:label "genetic diagnostic process" .
 
-:variant_ rdfs:label "dbsnp:rs121909098" .
+:variant_ sio:SIO_000339 dbsnp:rs121909098 . # is specified by
 
 ex:patientID
     sio:denotes ex:patientrole ;
