@@ -53,10 +53,12 @@ ex:generole
     rdfs:label "Target gene role" .
 
 ex:geneticdiagnosticprocess
-    sio:has-output dbsnp:rs121909098 ;
+    sio:has-output :variant_ ;
     sio:start-date "2020-10-18T13:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     a obo:NCIT_C15709 ;
     rdfs:label "genetic diagnostic process" .
+
+:variant_ rdfs:label "dbsnp:rs121909098" .
 
 ex:patientID
     sio:denotes ex:patientrole ;
