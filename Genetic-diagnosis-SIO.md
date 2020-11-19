@@ -80,9 +80,9 @@ ex:patienttaxon
     a obo:NCBITaxon_9606 ;
     rdfs:label "some taxon" .
 
-dbsnp:rs121909098
-    a obo:SO_0000694, obo:VariO_0138 ;
-    rdfs:label "rs121909098" .
+#dbsnp:rs121909098
+#    a obo:SO_0000694, obo:VariO_0138 ;
+#    rdfs:label "rs121909098" .
 
 obo:NCBITaxon_9606
     rdfs:label "Homo sapiens" .
