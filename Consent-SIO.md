@@ -25,7 +25,7 @@
 
 :process_ a obo:ICO_0000196 ;
     sio:SIO_000229 <http://example.org/my_consent_document.pdf> ;
-    prov:startedAtTime "2020-10-18T13:00:00"^^xsd:dateTime .
+    sio:000680 "2020-10-18T13:00:00"^^xsd:dateTime .  # has start time
 
 <http://example.org/my_consent_document.pdf> a sio:SIO_000340, obo:OBIB_0000488 .
 ```
@@ -46,7 +46,7 @@ Mark's example
 
 ex:consentingprocess
     sio:has-output <http://example.org/my_consent_document.pdf> ;
-    sio:start-date "2020-10-18T13:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    sio:000680 "2020-10-18T13:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;  # has start time
     a obo:ICO_0000196 ;
     rdfs:label "Consenting process" .
 
