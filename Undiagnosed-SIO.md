@@ -1,8 +1,8 @@
 ### Semantic model figure
 
 <p align="center">
-    <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/sio-model/7_Undiagnosed.png" target="_blank">
-        <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/sio-model/7_Undiagnosed.png">
+    <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/rdf/sio-model/7_Undiagnosed.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/rdf/sio-model/7_Undiagnosed.png">
     </a>
 </p>
 
