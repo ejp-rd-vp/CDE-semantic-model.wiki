@@ -39,6 +39,7 @@ An example rdf of person's birthdate
 An example rdf of person's gender
 
 ```ttl
+
 @prefix : <http://purl.org/ejp-rd/cde/v020/example-rdf/> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix sio: <http://semanticscience.org/resource/> .
