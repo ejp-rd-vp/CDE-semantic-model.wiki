@@ -2,7 +2,7 @@
 * [Modelling Process](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Modelling-Process)
   * [List of Ontologies used](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/List-of-Ontologies-in-the-model)
   * [License information for ontologies](https://github.com/ejp-rd-vp/CDE-semantic-model/wiki/License-information-for-the-list-of-ontologies-used-in-the-model)
-* Modules
+* Modules (v0.1.0)
   * [Person](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Person)
   * [Pseudonym](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Pseudonym)
   * [Personal information](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Personal-information)
@@ -14,7 +14,7 @@
   * [Consent](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Consent)
   * [Biobanks](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Biobanks)
   * [Disability](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Disability)
-* Modules following SIO Core "Strawman" Model
+* Modules(v0.2.0)
   * [Core Model](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Core-model-SIO)
   * [Pseudonym](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Pseudonym-SIO)
   * [Personal information](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Personal-information-SIO)
@@ -26,6 +26,3 @@
   * [Consent](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Consent-SIO)
   * [Biobanks](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Biobanks-SIO)
   * [Disability](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Disability-SIO)
-
-
-
