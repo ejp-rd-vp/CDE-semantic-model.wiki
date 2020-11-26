@@ -36,7 +36,7 @@
 :process_2 a obo:NCIT_C16205 ;
     sio:SIO_000229 :phenotype_ .
     
-:phenotype_ a obo:HP_0001249 . 
+:phenotype_ a obo:HP_0001249 .  
 ```
 
 Mark's example
