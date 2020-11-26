@@ -15,19 +15,27 @@
 @prefix sio: <http://semanticscience.org/resource/> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix prov: <http://www.w3.org/ns/prov#> .
 
 :person_ a sio:SIO_000498 ;
-    sio:has-role :role_ .
+    sio:SIO_000228 :role_1, :role_2 .
 
-:role_ a obo:OBI_0000093 ;
-    sio:SIO_000356 :process_ .
+:role_1 a obo:OBI_0000093 ;
+    sio:SIO_000356 :process_1 .
 
-:process_ a obo:ICO_0000196 ;
-    sio:SIO_000229 <http://example.org/my_consent_document.pdf> ;
-    sio:000680 "2020-10-18T13:00:00"^^xsd:dateTime .  # has start time
+:process_1 a obo:ICO_0000149 ;
+    sio:SIO_000229 :output_1 ;
+    sio:SIO_000680 "2020-10-18T13:00:00"^^xsd:dateTime .    
+    
+:role_2 a obo:OBI_0000093 ;
+    sio:SIO_000356 :process_2 .
 
-<http://example.org/my_consent_document.pdf> a sio:SIO_000340, obo:OBIB_0000488 .
+:process_2 a obo:ICO_0000181 ;
+    sio:SIO_000229 :output_2 ;
+    sio:SIO_000680 "2020-10-18T13:03:00"^^xsd:dateTime .
+    
+:output_1 a sio:SIO_000340, obo:OPMI_0000023 .
+
+:output_2 a sio:SIO_000340, obo:OPMI_0000024 .
 ```
 
 Mark's example
