@@ -17,8 +17,6 @@
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix sio: <http://semanticscience.org/resource/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix prov: <http://www.w3.org/ns/prov#> .
-
 
 :person_ a sio:SIO_000498 ;
   sio:SIO_000228 :role_ .
@@ -27,7 +25,7 @@
   sio:SIO_000356 :process_ .
 
 :process_ a obo:NCIT_C142427, obo:NCIT_C159705, sio:SIO_000006 ;
-    prov:startedAtTime "2020-10-18T13:00:00"^^xsd:dateTime .
+    sio:SIO_000680 "2020-10-18T13:00:00"^^xsd:dateTime .
 ```
 
 Mark's example
