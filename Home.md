@@ -15,7 +15,7 @@ Here, we present a semantic data model of [the set of common data elements for r
 The semantic data model is presented below in 11 modules describing the different 16 data elements. Central to each module is the 'person'. Each module has in addition different characteristics assigned to the person.
 
 
-### Modules (free-form)
+### Modules (v0.1.0)
   * [Person](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Person)
   * [Pseudonym](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Pseudonym)
   * [Personal information](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Personal-information)
@@ -28,7 +28,7 @@ The semantic data model is presented below in 11 modules describing the differen
   * [Biobanks](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Biobanks)
   * [Disability](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Disability)
 
-### Modules (SIO framework)
+### Modules (v0.2.0)
   * [Pseudonym](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Pseudonym-SIO)
   * [Personal information](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Personal-information-SIO)
   * [Patient status](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Patient-status-SIO)
