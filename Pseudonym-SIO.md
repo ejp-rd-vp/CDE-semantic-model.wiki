@@ -47,9 +47,8 @@ PREFIX sio: <http://semanticscience.org/resource/>
 PREFIX edam: <http://edamontology.org/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-
 :personShape IRI {
-  a [obo:NCBITaxon_9606];
+  a [sio:SIO_000498];
   sio:SIO_000228 @:personRoleShape
 }
 
