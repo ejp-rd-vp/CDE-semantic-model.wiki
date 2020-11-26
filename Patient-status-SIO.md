@@ -95,9 +95,8 @@ PREFIX sio: <http://semanticscience.org/resource/>
 PREFIX snomedct: <http://purl.bioontology.org/ontology/SNOMEDCT/>
 PREFIX hl7: <http://purl.bioontology.org/ontology/HL7/>
 
-
 :personShape IRI {
-  a [obo:NCBITaxon_9606];
+  a [sio:SIO_000498];
   sio:SIO_000228 @:personRoleShape;
   sio:SIO_000217 @:statusQualityShape
 }
@@ -108,13 +107,13 @@ PREFIX hl7: <http://purl.bioontology.org/ontology/HL7/>
 }
 
 :statusProcessShape IRI {
+  a [sio:SIO_000006];
   sio:SIO_000229 @:outputShape
 }
 
 :outputShape IRI {
   a [obo:PATO_0001422 obo:PATO_0001421  snomedct:399307001 hl7:C4291647]
 }
-
 
 :statusQualityShape IRI {
   a [obo:NCIT_C25688];
@@ -130,19 +129,19 @@ PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX sio: <http://semanticscience.org/resource/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-
 :personShape IRI {
-  a [obo:NCBITaxon_9606];
+  a [sio:SIO_000498];
   sio:SIO_000228 @:personRoleShape;
-   sio:SIO_000217 @:deadDateQualityShape
+  sio:SIO_000217 @:deadDateQualityShape
 }
 
 :personRoleShape IRI {
   a [obo:OBI_0000093];
-   sio:SIO_000356 @:deadDateProcessShape
+  sio:SIO_000356 @:deadDateProcessShape
 }
 
 :deadDateProcessShape IRI {
+  a [sio:SIO_000006];
   sio:SIO_000229 @:deadDateOutputShape
 }
 
@@ -150,7 +149,6 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
   a [sio:SIO_000340];
   sio:SIO_000300 xsd:dateTime
 }
-
 
 :deadDateQualityShape IRI {
   a [obo:NCIT_C70810];
