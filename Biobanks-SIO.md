@@ -21,22 +21,22 @@
     sio:SIO_000228 :role_1.
     
  :role_1 a obo:OBI_0000093 ;
-    sio:SIO_000356 :sampling_process_ .
+    sio:SIO_000356 :sample_collection_process_ .
 
-:specimen_ a sio:SIO_010412 ;
-  sio:SIO_000228 :role_2 .
+:sample_collection_process_ a obo:OBI_0000659;
+  sio:SIO_000229 :specimen_ .    
 
-:role_2 a obo:OBI_0000112 ;
-  sio:SIO_000356 :sampling_process_ .
+:specimen_ a sio:SIO_010412 .
 
 :biobank_ a obo:OMIABIS_0000010 ;
   dc:title "UK BioBank"^^xsd:string ;
-  sio:SIO_000228 :role_3 .
+  sio:SIO_000228 :role_2 .
   
-:role_3 a obo:OBI_0000947 ;
-  sio:SIO_000356 :sampling_process_ .
-
-:sampling_process_ a obo:OMIABIS_0000061 .
+:role_2 a obo:OBI_0000947 ;
+  sio:SIO_000356 :sample_storing_process_ .
+  
+:sample_storing_process_ a obo:ICO_0000060;
+  sio:SIO_000230 :specimen_.
 ```
 
 ***
@@ -65,23 +65,33 @@ PREFIX dc: <http://purl.org/dc/elements/1.1/>
   sio:SIO_000228 @:roleShape
 }
 
+:roleShape IRI {
+  a [obo:OBI_0000093];
+  sio:SIO_000356 @:samplingCollectionShape
+}
+
+:samplingCollectionShape IRI {
+  a [obo:OBI_0000659];
+  sio:SIO_000229 @:specimenShape
+}
+
 :specimenShape IRI {
-  a [sio:SIO_010412] ;
-  sio:SIO_000228 @:roleShape
+  a [sio:SIO_010412] 
 }
 
 :biobankShape IRI {
   a [obo:OMIABIS_0000010] ;
   dc:title xsd:string;
-  sio:SIO_000228 @:roleShape
+  sio:SIO_000228 @:biobankRoleShape
 }
 
-:roleShape IRI {
-  a [obo:OBI_0000093 obo:OBI_0000112 obo:OBI_0000947];
-  sio:SIO_000356 @:samplingprocessShape
+:biobankRoleShape IRI {
+  a [obo:OBI_0000947];
+  sio:SIO_000356 @:samplingStorageShape
 }
 
-:samplingprocessShape IRI {
-  a [obo:OMIABIS_0000061]
+:samplingStorageShape IRI {
+  a [obo:ICO_0000060];
+  sio:SIO_000230 @:specimenShape
 }
 ```
