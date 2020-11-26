@@ -94,9 +94,8 @@ PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX sio: <http://semanticscience.org/resource/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-
 :personShape IRI {
-  a [obo:NCBITaxon_9606];
+  a [sio:SIO_000498];
   sio:SIO_000228 @:personRoleShape;
   sio:SIO_000217 @:birthDateQualityShape
 }
@@ -107,6 +106,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 }
 
 :birthDateProcessShape IRI {
+  a [sio:SIO_000006];
   sio:SIO_000229 @:birthDateOutputShape
 }
 
@@ -128,9 +128,8 @@ PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX sio: <http://semanticscience.org/resource/>
 PREFIX snomedct: <http://purl.bioontology.org/ontology/SNOMEDCT/>
 
-
 :personShape IRI {
-  a [obo:NCBITaxon_9606];
+  a [sio:SIO_000498];
   sio:SIO_000228 @:personRoleShape;
   sio:SIO_000217 @:genderQualityShape
 }
@@ -146,6 +145,7 @@ PREFIX snomedct: <http://purl.bioontology.org/ontology/SNOMEDCT/>
 }
 
 :genderProcessShape IRI {
+  a [sio:SIO_000006];
   sio:SIO_000229 @:genderOutputShape
 }
 
