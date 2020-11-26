@@ -74,8 +74,6 @@ PREFIX : <http://purl.org/ejp-rd/cde/v020/shex/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX sio: <http://semanticscience.org/resource/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX prov: <http://www.w3.org/ns/prov#>
-
 
 :personShape IRI {
   a [sio:SIO_000498];
@@ -91,6 +89,6 @@ PREFIX prov: <http://www.w3.org/ns/prov#>
   a [sio:SIO_000006];
   a [obo:NCIT_C142427];
   a [obo:NCIT_C159705];
-  prov:startedAtTime xsd:dateTime
+  sio:SIO_000680 xsd:dateTime
 }
 ```
