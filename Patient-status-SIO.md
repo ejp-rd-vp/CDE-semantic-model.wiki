@@ -18,7 +18,6 @@ An example rdf of person's status
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix sio: <http://semanticscience.org/resource/> .
 
-
 :person_ a sio:SIO_000498 ;
   sio:SIO_000228 :role_ ;
   sio:SIO_000217 :quality_ . 
