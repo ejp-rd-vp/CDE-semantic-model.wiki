@@ -1,8 +1,8 @@
 ### Semantic model figure
 
 <p align="center">
-    <a href="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/sio-model/10_Disability.png" target="_blank">
-        <img src="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/sio-model/10_Disability.png">
+    <a href="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/rdf/sio-model/10_Disability.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/rdf/sio-model/10_Disability.png">
     </a>
 </p>
 
