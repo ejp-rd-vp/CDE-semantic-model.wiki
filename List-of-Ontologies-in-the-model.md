@@ -1,5 +1,7 @@
 This table has a list of all the ontologies used in the CDE semantic model. The first column has links to either download the ontology or to browse it. The prefix links are not all resolvable. Some comments on the usage of ontologies or the prefixes of the ontologies as used in the model are also given.
 
+Disclaimer: This table is outdated (version from 2020) and it will be updated in 2022.
+
  
 
 
