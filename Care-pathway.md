@@ -4,8 +4,8 @@
 ### Semantic model figure
 
 <p align="center">
-    <a href="https://github.com/LUMC-BioSemantics/ERN-common-data-elements/blob/master/images/4_Care_pathway.png" target="_blank">
-        <img src="https://github.com/LUMC-BioSemantics/ERN-common-data-elements/blob/master/images/4_Care_pathway.png">
+    <a href="https://github.com/LUMC-BioSemantics/ERN-common-data-elements/blob/master/images/4_Care_pathway" target="_blank">
+        <img src="https://github.com/LUMC-BioSemantics/ERN-common-data-elements/blob/master/images/4_Care_pathway">
     </a>
 </p>
 
