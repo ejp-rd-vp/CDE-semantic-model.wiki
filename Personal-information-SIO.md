@@ -1,8 +1,8 @@
 ### Semantic model figure
 
 <p align="center">
-    <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/rdf/sio-model/2_Personal_information.png" target="_blank">
-        <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/rdf/sio-model/2_Personal_information.png">
+    <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/DEPRECATED/images/rdf/sio-model/2_Personal_information.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/DEPRECATED/images/rdf/sio-model/2_Personal_information.png">
     </a>
 </p>
 
@@ -69,8 +69,8 @@ An example rdf of person's gender
 Date of birth
 
 <p align="center">
-    <a href="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/2_Personal_information_birthdate.png" target="_blank">
-        <img src="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/2_Personal_information_birthdate.png">
+    <a href="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/DEPRECATED/images/shex/sio-model/2_Personal_information_birthdate.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/DEPRECATED/images/shex/sio-model/2_Personal_information_birthdate.png">
     </a>
 </p>
 
@@ -78,8 +78,8 @@ Date of birth
 Gender
 
 <p align="center">
-    <a href="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/2_Personal_information_gender.png" target="_blank">
-        <img src="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/images/shex/sio-model/2_Personal_information_gender.png">
+    <a href="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/DEPRECATED/images/shex/sio-model/2_Personal_information_gender.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/DEPRECATED/images/shex/sio-model/2_Personal_information_gender.png">
     </a>
 </p>
 

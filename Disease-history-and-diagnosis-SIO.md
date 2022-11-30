@@ -1,8 +1,8 @@
 ### Semantic model figure
 
 <p align="center">
-    <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/rdf/sio-model/5_Disease_history_and_diagnosis.png" target="_blank">
-        <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/rdf/sio-model/5_Disease_history_and_diagnosis.png">
+    <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/DEPRECATED/images/rdf/sio-model/5_Disease_history_and_diagnosis.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/DEPRECATED/images/rdf/sio-model/5_Disease_history_and_diagnosis.png">
     </a>
 </p>
 
@@ -143,8 +143,8 @@ sio:role
 ##### ShEx figure
 
 <p align="center">
-    <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/shex/sio-model/5_Disease_history_and_diagnosis.png" target="_blank">
-        <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/images/shex/sio-model/5_Disease_history_and_diagnosis.png">
+    <a href="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/DEPRECATED/images/shex/sio-model/5_Disease_history_and_diagnosis.png" target="_blank">
+        <img src="https://github.com/ejp-rd-vp/ERN-common-data-elements/blob/develop/DEPRECATED/images/shex/sio-model/5_Disease_history_and_diagnosis.png">
     </a>
 </p>
 
