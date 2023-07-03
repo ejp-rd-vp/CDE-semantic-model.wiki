@@ -1,60 +1,17 @@
-### Semantic model figure
+This module describes the data elements related to consent from the group 'Research'. It specifically covers the CDE elements 7.1.'Agreement to be contacted for research purposes' and 7.2.'Consent to the reuse of data'.
+These elements, defined by the JRC, can be found on the EU RD Platform at [this link](https://eu-rd-platform.jrc.ec.europa.eu/sites/default/files/CDS/EU_RD_Platform_CDS_Final.pdf).
 
 <p align="center">
-    <a href="https://github.com/LUMC-BioSemantics/ERN-common-data-elements/blob/master/images/8_Consent.png" target="_blank">
-        <img src="https://github.com/LUMC-BioSemantics/ERN-common-data-elements/blob/master/images/8_Consent.png">
+    <a href="https://raw.githubusercontent.com/ejp-rd-vp/CDE-semantic-model/master/Images/Consent.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/ejp-rd-vp/CDE-semantic-model/master/Images/Consent.png">
     </a>
 </p>
 
-***
 
-### ShEx
+#### RDF representation:
 
-``` ShEx
-PREFIX : <http://purl.org/biosemantics-lumc/shex/ern-common-data-elements/>
-PREFIX obo: <http://purl.obolibrary.org/obo/> 
-PREFIX ncit: <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#>
-PREFIX rdf: <https://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX wdp: <https://www.wikidata.org/wiki/>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX sio: <http://semanticscience.org/resource/>
-PREFIX dct: <http://purl.org/dc/terms/>
+You can check an exemplar RDF-based representation for this Common data Element [here](../exemplar_rdf/Consent.nt)
 
-:personShape IRI { 
-  a [obo:NCBITaxon_9606];
-  sio:SIO_000008 @:futureResearchShape;
-  sio:SIO_000008 @:secondaryUseShape
-}
+#### CDE implementation:
 
-:futureResearchShape IRI {
-  a [obo:ICO_0000149];
-  sio:SIO_000300 [obo:NCIT_C49488 obo:NCIT_C49487]
-} 
-
-:secondaryUseShape IRI {
-  a [obo:ICO_0000181];
-  sio:SIO_000300 [obo:NCIT_C49488 obo:NCIT_C49487]
-} 
-
-```
-
-***
-
-### Example turtle
-
-```ttl
-@prefix : <http://purl.org/biosemantics-lumc/example-rdf/ern-common-data-elements/> .
-@prefix obo: <http://purl.obolibrary.org/obo/> . 
-@prefix sio: <http://semanticscience.org/resource/> .
-
-:person1 a obo:NCBITaxon_9606;
-  sio:SIO_000008 :futureResearch1;
-  sio:SIO_000008 :secondaryUse1 .
-
-:futureResearch1 a obo:ICO_0000149;
-  sio:SIO_000300 obo:NCIT_C49488 .
-
-:secondaryUse1 a obo:ICO_0000181;
-  sio:SIO_000300 obo:NCIT_C49487 .
-
-```
+If you're interested in implmenting this model on data, you can information around data requirements at our [Github implementation repo](https://github.com/ejp-rd-vp/CDE-semantic-model-implementations/blob/master/CDE_version_2.0.0/CSV_docs/glossary.md#consent-for-being-contacted):

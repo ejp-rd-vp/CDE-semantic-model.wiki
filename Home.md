@@ -1,75 +1,100 @@
+
 # Semantic data model of the set of common data elements for rare disease registration
+![GitHub](https://img.shields.io/github/license/ejp-rd-vp/CDE-semantic-model)
+![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/ejp-rd-vp/CDE-semantic-model)
 
-***
-> ###  Status: The rdf model is still in an early development stage. The current version of the model is intended for internal use and testing purpose only.  
+> To make rare disease registry data Interoperable (the <b>I</b> in FAIR).
 
-There are two versions of the model(s). Both versions of the model(s) uses the [SemanticScience Integrated Ontology](https://github.com/MaastrichtU-IDS/semanticscience) as an overarching framework for scholarly knowledge representation, into which these facets are mapped and organized.
+In this work we present a semantic data model for [the set of common data elements for rare diseases registration](https://eu-rd-platform.jrc.ec.europa.eu/sites/default/files/CDS/EU_RD_Platform_CDS_Final.pdf) recommended by the European commission Joint Research Centre. We proposed a semantic data model for these data elements.
 
-***
 ## CDE modules overview
 
 The figure below gives an overview of upper level concepts and properties used in our cde model.
 
 <p align="center"> 
-	<img src="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/Images/0.Unified_CDE_model.png"> 
+	<img src="https://raw.githubusercontent.com/ejp-rd-vp/CDE-semantic-model/master/Images/Core_model.png"> 
 	<p align="center">Figure 1: Common data element overall semantic model </p> 
 
 </p> 
 <hr>
 
 <p align="center"> 
-	<img src="https://github.com/ejp-rd-vp/CDE-semantic-model/blob/develop/Images/context_metadata.png"> 
+	<img src="https://raw.githubusercontent.com/ejp-rd-vp/CDE-semantic-model/master/Images/Metadata_context.png"> 
 	<p align="center">Figure 2: Observation context metadata layer </p> 
 
 </p> 
 <hr>
 
-_To make rare disease registry data Interoperable (the 'I' in FAIR). Version 0.2.0. License CC0._
+You can browse different CDE modules by visiting the links below.
 
-Here, we present a semantic data model of [the set of common data elements for rare diseases registration](https://eu-rd-platform.jrc.ec.europa.eu/sites/default/files/CDS/EU_RD_Platform_CDS_Final.pdf) recommended by the European commission joint research centre. There are 16 data elements: ‘Pseudonym’, ‘Date of Birth’, ‘Sex’, ‘Patient’s status’, ‘Date of death’, ‘First contact with specialised centre’, ‘Age at onset’, Age at diagnosis’, ‘Diagnosis of the rare disease’, ‘Genetic diagnosis’, ‘Undiagnosed case’, ‘Agreement to be contacted for research purposes’, ‘Consent to the reuse of data’, ’Biological sample’, ‘Link to a biobank’, ‘Classification of functioning/disability’.
+Patient personal information:
+* [Birthyear](docs/Birthyear.md) - describes patient year of birth
+* [Birthdate](docs/Birthdate.md) - describes patient date of birth
+* [Sex](docs/Sex.md) - describes patient sex at birth
+* [Body measurement](docs/Body_measurement.md) - describes patient physical measurement of the body. 
 
-The semantic data model is presented below in 11 modules describing the different 16 data elements. Central to each module is the 'person'. Each module has in addition different characteristics assigned to the person.
+Participation status:
+* [Status](docs/Status.md) - describes patient alive or dead status
+* [Deathdate](docs/Deathdate.md) - describes patient date of death
 
-### Modules (v1.0.0)
-  * [Pseudonym](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Pseudonym-SIO)
-  * [Personal information](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Personal-information-SIO)
-  * [Patient status](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Patient-status-SIO)
-  * [Care pathway](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Care-pathway-SIO)
-  * [Disease history and diagnosis](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Disease-history-and-diagnosis-SIO)
-  * [Genetic diagnosis](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Genetic-diagnosis-SIO)
-  * [Undiagnosed](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Undiagnosed-SIO)
-  * [Consent](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Consent-SIO)
-  * [Biobanks](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Biobanks-SIO)
-  * [Disability](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/Disability-SIO)
+Medical history:
+* [First confirmed visit](docs/First_visit.md) - describes patient first contact with specialized center
+* [Symptoms onset](docs/Symptoms_onset.md) - describes patient signs/symptoms onset
 
-### Modules (v2.0.0)
-* [Birthdate](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/2.Birthdate) 
-* [Sex](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/2.Sex)
-* [Status](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/3.Status) 
-* [Date of death](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/3.Date_of_death)
-* [First confirmed visit](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/4.Care_pathway)
-* [Diagnosis](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/6.Diagnosis)
-* [Date of diagnosis](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/5.Date_of_diagnosis) 
-* [Date of Symptom](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/5.Date_of_symptom) 
-* [Genotype](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/6.Genotype)
-* [Phenotype](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/6.Phenotype)
-* [Biobank](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/7.Biobank)
-* [Consent](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/7.Consent)
-* [Disability](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/8.Disability)
+Conditions and medical findings:
+* [Diagnosis](docs/Diagnosis.md) - describes patient disease diagnosis
+* [Symptoms and phenotype assessment](docs/Symptoms.md) - describes patient date of signs/symptoms and its onset
+* [Genetic information](docs/Genotype.md) - describes genetic diagnosis retained by the specialized center
+* [Disability](docs/Disability.md) - describes patientCore_model.png disability score
+* [Laboratory Measurement](docs/Laboratory.md) - describes patient laboratory measurements.
+* [Imaging](docs/Imaging.md) - capture any patient medical imaging data.
 
-Domain specfic common data element (DCDE) representations:
+Research availability and consent:
+* [Biobank](docs/Biobank.md) - describes availability of subject's samples in a biobank
+* [Consent](docs/Consent.md) - describes consent given by a subject
 
-* [Body measurement](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/DCDE_body_measurement)
-* [Laboratory Measurement](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/DCDE_lab_measurement) 
-* [Imaging](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/DCDE_imaging)
-* [Medications](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/DCDE_medications)
-* [Treatment/Therapy](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/DCDE_treatment)
-* [Clinical Trials](https://github.com/ejp-rd-vp/ERN-common-data-elements/wiki/DCDE_clinical_trials)
-   
-## General notes
-- The relationships defined in this semantic data model are all based on assigning characteristics to the patient/person. If multiple forms are filled in per patient/person we need to include clinical visits, including dates etc.
-- In this data model we have used **snomed**, which has a licence, which considerations do we need to take here when thinking about reusability within multiple countries?
+Treatment-related interventions:
+* [Medications](docs/Medication.md) - describes patient medications based on a prescription.
+* [Treatment/Therapy](docs/Intervention.md) - describes any component presented in treatment  and therapy procedures.
 
+Clinical trials:
+* [Clinical Trials](docs/Clinical_trials.md) - describes patient participation in clinical trials.
+
+##  Moving to the new version 2.0.0
+
+While considerable time was spent on the first generation of CDE models, the final published set remained inconsistent in a number of ways:
+
+1) Nodes had different numbers of ontological annotations, with no justification
+2) The CDE models adopted the high-level CDEs defined by the RD Platform, which were often aggregations of individual data elements.  As a consequence:
+
+    a) Registries did not always have all of the individual subcomponents to fulfil the model
+    
+    b) It was unclear what to do when a model couldn't be filled
+    
+    c) This led to data loss, when those data elements were not FAIR-transformed
+
+3) Date/time were sometimes included in the model, and sometimes not
+4) The CSV files all had a distinct structure, meaning each one needed fairly specialized code to generate. For more information about how to implement our CDE semantic model, click [here](https://github.com/ejp-rd-vp/CDE-semantic-model-implementations).
+5) There was no easy way to aggregate various observations together that might be related (e.g. the observations/interventions made during the course of a COVID infection)
+
+## Features of the new version:
+
+1) The overall model is identical to the original Core CDE model ([Figure 1](/Images/0.Unified_CDE_model.png)).
+2) Only one data element is modeled at a time; if you do not have that element, you do not use that model
+3) Every element of the model has an "upper ontology" type (e.g. "process") and a domain-specific type (e.g. "blood pressure measurement process").  Exactly two types per node.
+4) Date/Time is now considered metadata of the data model.  Even in the case where date/time are the core observation of the model (e.g. date of symptom onset) Thus, all models are identical in structure and metadata ([Figure 2](/Images/context_metadata.png)).
+5) This metadata takes the form of a "context" node (i.e. an RDF Quad, rather than an RDF Triple), which is annotated with various things.  In addition, the context node becomes "part of" a patient's overall timeline, which itself is modeled in RDF and creates a larger grouping of all observations about a patient.
+6) In addition to being "part of" a patient's timeline, context nodes _can be_ grouped into other arbitrary collections reflecting other kinds of groupings (like the COVID-19 infection scenario described above).  Its not mandatory to implement this in your model - it is merely made possible by this new model, which was not the case with the Version 1 models.
+  
+
+## Cite us
+To cite this model please use this publication [Semantic modeling of common data elements for rare disease registries, and a prototype workflow for their deployment over registry data](https://doi.org/10.1186/s13326-022-00264-6).
 
 ## Feedback
-Your feedback is more than welcome it will help us improve our semantic data model. Please use [github issues](https://github.com/ejp-rd-vp/ERN-common-data-elements/issues) to provide your feedback. If you are new to github please see [this video](https://www.youtube.com/watch?v=TJlYiMp8FuY) to know more about github issues.
+Your feedback is more than welcome it will help us improve our semantic data model. Please use [github issues](https://github.com/ejp-rd-vp/ERN-common-data-elements/issues) to provide your feedback.
+
+## Acknowledgement
+This work was done in the [European Joint Programme on Rare Diseases (EJP RD)](https://www.ejprarediseases.org/) project which has received funding from the European Union's Horizon 2020 research and innovation programme under grant agreement N°82557.  
+![EU logo](https://github.com/ejp-rd-vp/smart-guidance/blob/main/images/eu-flag.png?raw=true)  
+
+
