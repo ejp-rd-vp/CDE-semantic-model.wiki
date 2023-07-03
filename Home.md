@@ -28,37 +28,37 @@ The figure below gives an overview of upper level concepts and properties used i
 You can browse different CDE modules by visiting the links below.
 
 Patient personal information:
-* [Birthyear](docs/Birthyear.md) - describes patient year of birth
-* [Birthdate](docs/Birthdate.md) - describes patient date of birth
-* [Sex](docs/Sex.md) - describes patient sex at birth
+* [Birthyear](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Birthyear.md) - describes patient year of birth
+* [Birthdate](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Birthdate.md) - describes patient date of birth
+* [Sex](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Sex.md) - describes patient sex at birth
 * [Body measurement](docs/Body_measurement.md) - describes patient physical measurement of the body. 
 
 Participation status:
-* [Status](docs/Status.md) - describes patient alive or dead status
-* [Deathdate](docs/Deathdate.md) - describes patient date of death
+* [Status](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Status.md) - describes patient alive or dead status
+* [Deathdate](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Deathdate.md) - describes patient date of death
 
 Medical history:
-* [First confirmed visit](docs/First_visit.md) - describes patient first contact with specialized center
-* [Symptoms onset](docs/Symptoms_onset.md) - describes patient signs/symptoms onset
+* [First confirmed visit](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/First_visit.md) - describes patient first contact with specialized center
+* [Symptoms onset](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Symptoms_onset.md) - describes patient signs/symptoms onset
 
 Conditions and medical findings:
-* [Diagnosis](docs/Diagnosis.md) - describes patient disease diagnosis
-* [Symptoms and phenotype assessment](docs/Symptoms.md) - describes patient date of signs/symptoms and its onset
-* [Genetic information](docs/Genotype.md) - describes genetic diagnosis retained by the specialized center
-* [Disability](docs/Disability.md) - describes patientCore_model.png disability score
-* [Laboratory Measurement](docs/Laboratory.md) - describes patient laboratory measurements.
-* [Imaging](docs/Imaging.md) - capture any patient medical imaging data.
+* [Diagnosis](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Diagnosis.md) - describes patient disease diagnosis
+* [Symptoms and phenotype assessment](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Symptoms.md) - describes patient date of signs/symptoms and its onset
+* [Genetic information](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Genotype.md) - describes genetic diagnosis retained by the specialized center
+* [Disability](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Disability.md) - describes patientCore_model.png disability score
+* [Laboratory Measurement](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Laboratory.md) - describes patient laboratory measurements.
+* [Imaging](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/maging.md) - capture any patient medical imaging data.
 
 Research availability and consent:
-* [Biobank](docs/Biobank.md) - describes availability of subject's samples in a biobank
-* [Consent](docs/Consent.md) - describes consent given by a subject
+* [Biobank](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Biobank.md) - describes availability of subject's samples in a biobank
+* [Consent](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Consent.md) - describes consent given by a subject
 
 Treatment-related interventions:
-* [Medications](docs/Medication.md) - describes patient medications based on a prescription.
-* [Treatment/Therapy](docs/Intervention.md) - describes any component presented in treatment  and therapy procedures.
+* [Medications](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Medication.md) - describes patient medications based on a prescription.
+* [Treatment/Therapy](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Intervention.md) - describes any component presented in treatment  and therapy procedures.
 
 Clinical trials:
-* [Clinical Trials](docs/Clinical_trials.md) - describes patient participation in clinical trials.
+* [Clinical Trials](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/docs/Clinical_trials.md) - describes patient participation in clinical trials.
 
 ##  Moving to the new version 2.0.0
 

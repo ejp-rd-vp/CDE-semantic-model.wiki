@@ -9,7 +9,7 @@ This module describes the data element 8.1'Classification of functioning/disabil
 
 #### RDF representation:
 
-You can check an exemplar RDF-based representation for this Common data Element [here](../exemplar_rdf/Disability.nt)
+You can check an exemplar RDF-based representation for this Common data Element [here](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/exemplar_rdf/Disability.nt)
 
 #### CDE implementation:
 

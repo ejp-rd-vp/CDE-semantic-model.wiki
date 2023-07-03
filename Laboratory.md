@@ -8,7 +8,7 @@
 
 #### RDF representation:
 
-You can check an exemplar RDF-based representation for this Common data Element [here](../exemplar_rdf/Lab_measurement.nt)
+You can check an exemplar RDF-based representation for this Common data Element [here](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/exemplar_rdf/Lab_measurement.nt)
 
 #### CDE implementation:
 

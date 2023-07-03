@@ -10,7 +10,7 @@ These elements, defined by the JRC, can be found on the EU RD Platform at [this 
 
 #### RDF representation:
 
-You can check an exemplar RDF-based representation for this Common data Element [here](../exemplar_rdf/Genotype.nt)
+You can check an exemplar RDF-based representation for this Common data Element [here](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/exemplar_rdf/Genotype.nt)
 
 #### CDE implementation:
 If you're interested in implmenting this model on data, you can information around data requirements at our [Github implementation repo](https://github.com/ejp-rd-vp/CDE-semantic-model-implementations/blob/master/CDE_version_2.0.0/CSV_docs/glossary.md#genetic-information):

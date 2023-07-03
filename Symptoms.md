@@ -8,7 +8,7 @@ This module describes the data element 6.2 'Phenotype' in undiagnosed case which
 
 #### RDF representation:
 
-You can check an exemplar RDF-based representation for this Common data Element [here](../exemplar_rdf/Symptoms.nt)
+You can check an exemplar RDF-based representation for this Common data Element [here](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/exemplar_rdf/Symptoms.nt)
 
 #### CDE implementation:
 

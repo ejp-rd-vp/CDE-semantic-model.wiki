@@ -9,7 +9,7 @@ These elements, defined by the JRC, can be found on the EU RD Platform at [this 
 
 #### RDF representation:
 
-You can check an exemplar RDF-based representation for this Common data Element [here](../exemplar_rdf/Symptoms_onset.nt)
+You can check an exemplar RDF-based representation for this Common data Element [here](https://github.com/ejp-rd-vp/CDE-semantic-model/blob/master/exemplar_rdf/Symptoms_onset.nt)
 
 #### CDE implementation:
 
