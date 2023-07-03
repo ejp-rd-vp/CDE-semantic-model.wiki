@@ -7,7 +7,7 @@
 
 * **Modules (v2.0.0)**
 
-  * [List of Ontologies used in version 2.0.0](https://github.com/ejp-rd-vp/CDE-semantic-model/wiki/List-of-Ontologies-in-the-model)
+  * [List of Ontologies used in version 2.0.0](https://github.com/ejp-rd-vp/CDE-semantic-model/wiki/List-of-Ontologies-in-the-model_v2)
   - Patient personal information:
     * [Birthyear](https://github.com/ejp-rd-vp/CDE-semantic-model/wiki/Birthyear)
     * [Birthdate](https://github.com/ejp-rd-vp/CDE-semantic-model/wiki/Birthdate)
@@ -44,7 +44,7 @@
 </t>
 
 * **Modules (v1.0.0)** *CURRENTLY DEPRECATED*
-  * [List of Ontologies used in version 1.0.0](https://github.com/ejp-rd-vp/CDE-semantic-model/wiki/List-of-Ontologies-in-the-model)
+  * [List of Ontologies used in version 1.0.0](https://github.com/ejp-rd-vp/CDE-semantic-model/wiki/List-of-Ontologies-in-the-model_v1)
   * List of modules:
     * [Pseudonym](https://github.com/ejp-rd-vp/CDE-semantic-model/wiki/Pseudonym-SIO)
     * [Personal information](https://github.com/ejp-rd-vp/CDE-semantic-model/wiki/Personal-information-SIO)
