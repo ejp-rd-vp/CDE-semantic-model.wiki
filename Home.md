@@ -7,6 +7,9 @@
 
 In this work we present a semantic data model for [the set of common data elements for rare diseases registration](https://eu-rd-platform.jrc.ec.europa.eu/sites/default/files/CDS/EU_RD_Platform_CDS_Final.pdf) recommended by the European commission Joint Research Centre. We proposed a semantic data model for these data elements.
 
+# *IMPORTANT ANNOUNCEMENT!*
+This Github repository is currently deprecated, The new stable version of this semantic model is maintained as Clinical And Registry Entries (CARE) Semantic Model. This model is maintained at this different [Github registry](https://github.com/ejp-rd-vp/CARE-Semantic-Model)
+
 ## CDE modules overview
 
 The figure below gives an overview of upper level concepts and properties used in our cde model.
